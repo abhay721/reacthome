@@ -1,0 +1,51 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  font-family:'Courier New', Courier, monospace;
+}
+
+.parent{
+  width: 100%;
+  
+  background-color: black;
+  padding: 40px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  
+}
+.card {
+  width:  350px;
+  height: 260px;
+  background-color: aquamarine;
+  border-radius: 70px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between ;
+}
+
+.top img{
+  width: 40px;
+  height:40px;
+  border-radius: 50%;
+  border: 2px solid burlywood;
+  overflow: hidden;
+}
+
+.card .top{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+}
+
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 2px solid burlywood;
+}

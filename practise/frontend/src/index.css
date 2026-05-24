@@ -1,0 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: azure;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+  
+}
+
+body {
+ background-color: black;
+}
+
+.card {
+  background-color: rgb(228, 132, 15);
+  padding: 23px;
+  border: 2px solid white;
+  border-radius: 50px;
+
+}
